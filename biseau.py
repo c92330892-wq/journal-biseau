@@ -1481,10 +1481,12 @@ def figures_en_formation(donnees, btc):
             debuts_z = [int(np.searchsorted(d1.index.values, z["ts"].floor("D").to_datetime64())) for z in zones]
             a0 = max(0, t - 250, min([f["S"] - 15] + [i_ - 3 for i_ in debuts_z]))
             jour = lambda i: f"{(d1.index[i] if i < len(d1) else d1.index[-1] + pd.Timedelta(days=i - len(d1) + 1)):%Y-%m-%d}"
+            debut4 = min([d1.index[f["S"]]] + [z["ts"] for z in zones])
             graphe = {"bougies": [[jour(i), r6(o[i]), r6(h[i]), r6(l[i]), r6(c[i])] for i in range(a0, t + 1)],
+                      "bougies_4h": bougies_4h(info["df"], debut4),
                       "ligne_haut": [[jour(f["S"]), r6(Uf(f, f["S"]))], [jour(t + 1), r6(Uf(f, t + 1))]],
                       "ligne_bas": [[jour(f["S"]), r6(Lf(f, f["S"]))], [jour(t + 1), r6(Lf(f, t + 1))]],
-                      "zones": [{"bas": r6(z["bas"]), "haut": r6(z["haut"]), "tf": z["tf"], "debut": f"{z['ts']:%Y-%m-%d}"} for z in zones]}
+                      "zones": [{"bas": r6(z["bas"]), "haut": r6(z["haut"]), "tf": z["tf"], "debut": f"{z['ts']:%Y-%m-%d}", "debut_ts": f"{z['ts']:%Y-%m-%dT%H:%M}"} for z in zones]}
             res.append({"graphe": graphe, "crypto": info["paire"], "symbole": sym, "rang": info.get("rank"), "taille": f["taille"], "forme": f["forme"],
                         "debut": f"{d1.index[f['S']]:%Y-%m-%d}", "jours": int(t - f["S"]), "cours": float(cours),
                         "niveau_cassure": float(niveau), "distance_pct": round((niveau / cours - 1) * 100, 2),
@@ -1496,6 +1498,14 @@ def figures_en_formation(donnees, btc):
     return sorted(res, key=lambda r: r["distance_pct"])
 
 _CACHE_D1 = {}
+def bougies_4h(df4, debut_ts, jours_max=90):
+    """Bougies 4H clôturées depuis debut_ts (au plus jours_max jours) jusqu'à maintenant."""
+    r6 = lambda x: float(f"{float(x):.6g}")
+    a = max(pd.Timestamp(debut_ts) - pd.Timedelta(days=2), df4.index[-1] - pd.Timedelta(days=jours_max))
+    d = df4[df4.index >= a]
+    return [[f"{t:%Y-%m-%dT%H:%M}", r6(o), r6(h), r6(l), r6(c)] for t, o, h, l, c in
+            zip(d.index, d["open"].values, d["high"].values, d["low"].values, d["close"].values)]
+
 def graphe_trade(donnees, r):
     """Bougies Daily de la figure jusqu'à aujourd'hui + droites jusqu'à la cassure, entrée, stop, paliers (depuis leur bougie)."""
     sym = r["symbole"]
@@ -1514,10 +1524,12 @@ def graphe_trade(donnees, r):
     sortie = None
     if "date_sortie" in r and r.get("raison") not in ("en cours", "nouveau signal"):
         sortie = [f"{pd.Timestamp(r['date_sortie']):%Y-%m-%d}", None]
+    debut4 = min([d1.index[f["S"]]] + [z["ts"] for z in zones])
     return {"bougies": [[jour(i), r6(o[i]), r6(h[i]), r6(l[i]), r6(c[i])] for i in range(a0, t + 1)],
+            "bougies_4h": bougies_4h(donnees[sym]["df"], debut4),
             "ligne_haut": [[jour(f["S"]), r6(Uf(f, f["S"]))], [jour(f["fin"]), r6(Uf(f, f["fin"]))]],
             "ligne_bas": [[jour(f["S"]), r6(Lf(f, f["S"]))], [jour(f["fin"]), r6(Lf(f, f["fin"]))]],
-            "zones": [{"bas": r6(z["bas"]), "haut": r6(z["haut"]), "tf": z["tf"], "debut": f"{z['ts']:%Y-%m-%d}"} for z in zones],
+            "zones": [{"bas": r6(z["bas"]), "haut": r6(z["haut"]), "tf": z["tf"], "debut": f"{z['ts']:%Y-%m-%d}", "debut_ts": f"{z['ts']:%Y-%m-%dT%H:%M}"} for z in zones],
             "entree": [f"{pd.Timestamp(r['date_entree']):%Y-%m-%d}", r6(r["entree"])], "stop": r6(r["stop"]),
             "cassure": jour(f["fin"]), "sortie": sortie}
 
