@@ -1,5 +1,5 @@
 {
- "scan": "2026-12-01 18:58:48.141599+00:00",
+ "scan": "2026-12-01 20:23:26.387122+00:00",
  "btc_haussier": false,
  "nouveaux": [
   {
@@ -333,7 +333,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 0.05775,
    "stop": 0.04677571428571429,
    "risque": 0.19003092145949288,
@@ -341,7 +341,7 @@
    "dist_1": 0.04675324675324655,
    "dist_dernier": 0.49177489177489186,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.0253066414105374,
    "R": 0.13317117664943692,
@@ -350,7 +350,7 @@
    "nb_heures": 72,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.0593
+   "cours": 0.05928
   },
   {
    "symbole": "LINK",
@@ -361,7 +361,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-26 00:00:00+00:00",
-   "x0": 2605,
+   "x0": 2604,
    "entree": 9.055,
    "stop": 8.124454545454546,
    "risque": 0.1027659254053511,
@@ -369,7 +369,7 @@
    "dist_1": 0.1328547763666481,
    "dist_dernier": 0.46062948647156254,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.015195627122739364,
    "R": 0.1478663969871488,
@@ -378,7 +378,7 @@
    "nb_heures": 120,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 9.186
+   "cours": 9.134
   },
   {
    "symbole": "ADA",
@@ -389,7 +389,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-30 00:00:00+00:00",
-   "x0": 2629,
+   "x0": 2628,
    "entree": 0.1444,
    "stop": 0.11684545454545454,
    "risque": 0.1908209519012843,
@@ -397,7 +397,7 @@
    "dist_1": 0.08518005540166218,
    "dist_dernier": 0.7108725761772852,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.018044974416165704,
    "R": 0.09456495335743188,
@@ -406,35 +406,7 @@
    "nb_heures": 24,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.1512
-  },
-  {
-   "symbole": "NEAR",
-   "paire": "NEAR/USDT",
-   "source": "Binance",
-   "tf_figure": "Daily",
-   "taille": "petite",
-   "forme": "canal parallèle",
-   "btc": false,
-   "date_entree": "2026-11-30 00:00:00+00:00",
-   "x0": 2629,
-   "entree": 2.961,
-   "stop": 2.12254054054054,
-   "risque": 0.2831676661463896,
-   "nb_paliers": 2,
-   "dist_1": 0.12022965214454584,
-   "dist_dernier": 0.3220195879770349,
-   "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
-   "date_sortie": "2026-11-30 20:00:00+00:00",
-   "pct": 0.05867081247020489,
-   "R": 0.2071946040614459,
-   "raison": "en cours",
-   "paliers_atteints": 0,
-   "nb_heures": 24,
-   "div_rsi": false,
-   "volume_fort": false,
-   "cours": 3.243
+   "cours": 0.1507
   },
   {
    "symbole": "BCH",
@@ -445,7 +417,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 207.3,
    "stop": 164.10000000000002,
    "risque": 0.2083936324167872,
@@ -453,7 +425,7 @@
    "dist_1": 0.12928123492522903,
    "dist_dernier": 0.8974915581283165,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.02544344223070727,
    "R": 0.1220931845931856,
@@ -462,7 +434,35 @@
    "nb_heures": 72,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 217.7
+   "cours": 213.9
+  },
+  {
+   "symbole": "NEAR",
+   "paire": "NEAR/USDT",
+   "source": "Binance",
+   "tf_figure": "Daily",
+   "taille": "petite",
+   "forme": "canal parallèle",
+   "btc": false,
+   "date_entree": "2026-11-30 00:00:00+00:00",
+   "x0": 2628,
+   "entree": 2.961,
+   "stop": 2.12254054054054,
+   "risque": 0.2831676661463896,
+   "nb_paliers": 2,
+   "dist_1": 0.12022965214454584,
+   "dist_dernier": 0.3220195879770349,
+   "sortie_type": "Paliers égaux (milieu de chaque FVG)",
+   "x_sortie": 2633,
+   "date_sortie": "2026-11-30 20:00:00+00:00",
+   "pct": 0.05867081247020489,
+   "R": 0.2071946040614459,
+   "raison": "en cours",
+   "paliers_atteints": 0,
+   "nb_heures": 24,
+   "div_rsi": false,
+   "volume_fort": false,
+   "cours": 3.27
   },
   {
    "symbole": "UNI",
@@ -473,7 +473,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-30 00:00:00+00:00",
-   "x0": 2629,
+   "x0": 2628,
    "entree": 4.654,
    "stop": 3.6954285714285713,
    "risque": 0.2059672171404015,
@@ -481,7 +481,7 @@
    "dist_1": 0.17189514396218297,
    "dist_dernier": 0.7757842715943275,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.03574337136864014,
    "R": 0.17353912853167788,
@@ -490,7 +490,7 @@
    "nb_heures": 24,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 4.953
+   "cours": 4.933
   },
   {
    "symbole": "SUI",
@@ -501,7 +501,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-25 00:00:00+00:00",
-   "x0": 2599,
+   "x0": 2598,
    "entree": 0.6486,
    "stop": 0.5427875,
    "risque": 0.16313983965464074,
@@ -509,7 +509,7 @@
    "dist_1": 0.14801110083256264,
    "dist_dernier": 0.7895467160037004,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.03154569759565162,
    "R": 0.19336599608306812,
@@ -518,7 +518,7 @@
    "nb_heures": 144,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.6801
+   "cours": 0.6805
   },
   {
    "symbole": "HBAR",
@@ -529,7 +529,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 0.054,
    "stop": 0.04219285714285715,
    "risque": 0.2186507936507935,
@@ -537,7 +537,7 @@
    "dist_1": 0.1962962962962964,
    "dist_dernier": 0.6991666666666667,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.040809190809190654,
    "R": -0.18664094526163433,
@@ -546,7 +546,7 @@
    "nb_heures": 72,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.05184
+   "cours": 0.05141
   },
   {
    "symbole": "CRO",
@@ -557,7 +557,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-30 00:00:00+00:00",
-   "x0": 2629,
+   "x0": 2628,
    "entree": 0.03923,
    "stop": 0.03381571428571429,
    "risque": 0.1380139106369032,
@@ -565,7 +565,7 @@
    "dist_1": 0.1483558501147082,
    "dist_dernier": 0.6552383380066278,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.014463487060988989,
    "R": -0.10479731350443768,
@@ -574,7 +574,7 @@
    "nb_heures": 24,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.03901
+   "cours": 0.03821
   },
   {
    "symbole": "OKB",
@@ -585,7 +585,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 83.439,
    "stop": 65.1526923076923,
    "risque": 0.21915780021701708,
@@ -593,7 +593,7 @@
    "dist_1": 0.08475652872158101,
    "dist_dernier": 0.5080537877970734,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.02321548584087707,
    "R": 0.10593045658374173,
@@ -602,7 +602,7 @@
    "nb_heures": 72,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 87.07
+   "cours": 87.11
   },
   {
    "symbole": "PEPE",
@@ -613,7 +613,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-25 00:00:00+00:00",
-   "x0": 2599,
+   "x0": 2598,
    "entree": 3.45e-06,
    "stop": 2.9471428571428572e-06,
    "risque": 0.1457556935817805,
@@ -621,7 +621,7 @@
    "dist_1": 0.18260869565217397,
    "dist_dernier": 0.43333333333333335,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.038500629804977704,
    "R": 0.2641449459631283,
@@ -641,7 +641,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 0.1041,
    "stop": 0.06894545454545455,
    "risque": 0.3376997642127325,
@@ -649,7 +649,7 @@
    "dist_1": 0.1738712776176754,
    "dist_dernier": 1.2372718539865515,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.0029566974811930935,
    "R": -0.008755402859359223,
@@ -658,7 +658,7 @@
    "nb_heures": 72,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.1092
+   "cours": 0.1085
   },
   {
    "symbole": "ONDO",
@@ -669,7 +669,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-27 00:00:00+00:00",
-   "x0": 2611,
+   "x0": 2610,
    "entree": 0.2873,
    "stop": 0.2648818181818181,
    "risque": 0.07803056671834978,
@@ -677,7 +677,7 @@
    "dist_1": 0.09641489731987463,
    "dist_dernier": 0.5830142707970762,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.027703587745355973,
    "R": -0.3550350703635369,
@@ -686,7 +686,7 @@
    "nb_heures": 96,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.2871
+   "cours": 0.2846
   },
   {
    "symbole": "ICP",
@@ -697,7 +697,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-30 00:00:00+00:00",
-   "x0": 2629,
+   "x0": 2628,
    "entree": 1.92,
    "stop": 1.654875,
    "risque": 0.13808593749999992,
@@ -705,7 +705,7 @@
    "dist_1": 0.022916666666666696,
    "dist_dernier": 0.7484375000000001,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.01723432817182835,
    "R": 0.12480871321041188,
@@ -714,7 +714,7 @@
    "nb_heures": 24,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 2.004
+   "cours": 1.987
   },
   {
    "symbole": "PUMP",
@@ -725,7 +725,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 0.002599,
    "stop": 0.0018943529411764705,
    "risque": 0.27112237738496714,
@@ -733,7 +733,7 @@
    "dist_1": 0.15505963832243164,
    "dist_dernier": 1.0854174682570217,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.07787287741116145,
    "R": 0.28722408737435057,
@@ -742,7 +742,7 @@
    "nb_heures": 72,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.002953
+   "cours": 0.002964
   },
   {
    "symbole": "WLD",
@@ -753,7 +753,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 0.2473,
    "stop": 0.1416,
    "risque": 0.42741609381318235,
@@ -761,7 +761,7 @@
    "dist_1": 0.10190052567731511,
    "dist_dernier": 1.291548726243429,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.0032086797149473156,
    "R": -0.007507156986816189,
@@ -770,7 +770,7 @@
    "nb_heures": 72,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.2482
+   "cours": 0.2492
   },
   {
    "symbole": "ARB",
@@ -781,7 +781,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 0.1152,
    "stop": 0.0855,
    "risque": 0.25781249999999994,
@@ -789,7 +789,7 @@
    "dist_1": 0.32638888888888884,
    "dist_dernier": 0.34765625,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.002864323176823058,
    "R": -0.01111010201919247,
@@ -798,7 +798,7 @@
    "nb_heures": 72,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.1179
+   "cours": 0.1195
   },
   {
    "symbole": "JUP",
@@ -809,7 +809,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-19 00:00:00+00:00",
-   "x0": 2563,
+   "x0": 2562,
    "entree": 0.2623,
    "stop": 0.21303333333333335,
    "risque": 0.187825644935824,
@@ -817,7 +817,7 @@
    "dist_1": 0.031261913839115696,
    "dist_dernier": 0.33301563095691966,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.05678728438926672,
    "R": -0.30234042006707723,
@@ -826,7 +826,7 @@
    "nb_heures": 288,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.248
+   "cours": 0.2486
   },
   {
    "symbole": "POL",
@@ -837,7 +837,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 0.07794,
    "stop": 0.06783999999999998,
    "risque": 0.12958686168847847,
@@ -845,7 +845,7 @@
    "dist_1": 0.21965614575314363,
    "dist_dernier": 0.23158840133435987,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.03503424981485004,
    "R": -0.2703534089672682,
@@ -854,7 +854,7 @@
    "nb_heures": 72,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.07588
+   "cours": 0.07559
   },
   {
    "symbole": "KAS",
@@ -865,7 +865,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-25 00:00:00+00:00",
-   "x0": 2599,
+   "x0": 2598,
    "entree": 0.026188,
    "stop": 0.0228705,
    "risque": 0.12668015885138234,
@@ -873,7 +873,7 @@
    "dist_1": 0.17954788452726445,
    "dist_dernier": 0.5472353749809074,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.0022647659351492377,
    "R": -0.017877826770064272,
@@ -882,63 +882,7 @@
    "nb_heures": 144,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.026654
-  },
-  {
-   "symbole": "RENDER",
-   "paire": "RENDER/USDT",
-   "source": "Binance",
-   "tf_figure": "Daily",
-   "taille": "petite",
-   "forme": "canal parallèle",
-   "btc": false,
-   "date_entree": "2026-11-10 00:00:00+00:00",
-   "x0": 2509,
-   "entree": 1.586,
-   "stop": 1.225833333333333,
-   "risque": 0.227091214796133,
-   "nb_paliers": 2,
-   "dist_1": 0.03467843631778056,
-   "dist_dernier": 0.18915510718789408,
-   "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
-   "date_sortie": "2026-11-30 20:00:00+00:00",
-   "pct": -0.17693151741071034,
-   "R": -0.7791209253495226,
-   "raison": "en cours",
-   "paliers_atteints": 0,
-   "nb_heures": 504,
-   "div_rsi": true,
-   "volume_fort": true,
-   "cours": 1.319
-  },
-  {
-   "symbole": "RENDER",
-   "paire": "RENDER/USDT",
-   "source": "Binance",
-   "tf_figure": "Daily",
-   "taille": "petite",
-   "forme": "canal parallèle",
-   "btc": false,
-   "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
-   "entree": 1.39,
-   "stop": 1.069,
-   "risque": 0.23093525179856114,
-   "nb_paliers": 2,
-   "dist_1": 0.1805755395683455,
-   "dist_dernier": 0.3568345323741009,
-   "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
-   "date_sortie": "2026-11-30 20:00:00+00:00",
-   "pct": -0.060872940009630505,
-   "R": -0.2635931047145994,
-   "raison": "en cours",
-   "paliers_atteints": 0,
-   "nb_heures": 72,
-   "div_rsi": false,
-   "volume_fort": false,
-   "cours": 1.319
+   "cours": 0.026489
   },
   {
    "symbole": "ALGO",
@@ -949,7 +893,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-24 00:00:00+00:00",
-   "x0": 2593,
+   "x0": 2592,
    "entree": 0.0815,
    "stop": 0.06604000000000002,
    "risque": 0.18969325153374217,
@@ -957,7 +901,7 @@
    "dist_1": 0.10306748466257654,
    "dist_dernier": 0.376687116564417,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.030162475561248403,
    "R": -0.15900658203374818,
@@ -966,7 +910,63 @@
    "nb_heures": 168,
    "div_rsi": false,
    "volume_fort": true,
-   "cours": 0.0811
+   "cours": 0.0808
+  },
+  {
+   "symbole": "RENDER",
+   "paire": "RENDER/USDT",
+   "source": "Binance",
+   "tf_figure": "Daily",
+   "taille": "petite",
+   "forme": "canal parallèle",
+   "btc": false,
+   "date_entree": "2026-11-10 00:00:00+00:00",
+   "x0": 2508,
+   "entree": 1.586,
+   "stop": 1.225833333333333,
+   "risque": 0.227091214796133,
+   "nb_paliers": 2,
+   "dist_1": 0.03467843631778056,
+   "dist_dernier": 0.18915510718789408,
+   "sortie_type": "Paliers égaux (milieu de chaque FVG)",
+   "x_sortie": 2633,
+   "date_sortie": "2026-11-30 20:00:00+00:00",
+   "pct": -0.17693151741071034,
+   "R": -0.7791209253495226,
+   "raison": "en cours",
+   "paliers_atteints": 0,
+   "nb_heures": 504,
+   "div_rsi": true,
+   "volume_fort": true,
+   "cours": 1.308
+  },
+  {
+   "symbole": "RENDER",
+   "paire": "RENDER/USDT",
+   "source": "Binance",
+   "tf_figure": "Daily",
+   "taille": "petite",
+   "forme": "canal parallèle",
+   "btc": false,
+   "date_entree": "2026-11-28 00:00:00+00:00",
+   "x0": 2616,
+   "entree": 1.39,
+   "stop": 1.069,
+   "risque": 0.23093525179856114,
+   "nb_paliers": 2,
+   "dist_1": 0.1805755395683455,
+   "dist_dernier": 0.3568345323741009,
+   "sortie_type": "Paliers égaux (milieu de chaque FVG)",
+   "x_sortie": 2633,
+   "date_sortie": "2026-11-30 20:00:00+00:00",
+   "pct": -0.060872940009630505,
+   "R": -0.2635931047145994,
+   "raison": "en cours",
+   "paliers_atteints": 0,
+   "nb_heures": 72,
+   "div_rsi": false,
+   "volume_fort": false,
+   "cours": 1.308
   },
   {
    "symbole": "ATOM",
@@ -977,7 +977,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-24 00:00:00+00:00",
-   "x0": 2593,
+   "x0": 2592,
    "entree": 1.282,
    "stop": 1.0171428571428571,
    "risque": 0.20659683530198353,
@@ -985,7 +985,7 @@
    "dist_1": 0.004680187207488196,
    "dist_dernier": 0.34438377535101394,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.05337720002306573,
    "R": -0.2583640738980538,
@@ -994,7 +994,7 @@
    "nb_heures": 168,
    "div_rsi": true,
    "volume_fort": true,
-   "cours": 1.198
+   "cours": 1.211
   },
   {
    "symbole": "DASH",
@@ -1005,7 +1005,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-30 00:00:00+00:00",
-   "x0": 2629,
+   "x0": 2628,
    "entree": 35.7,
    "stop": 25.41090909090909,
    "risque": 0.2882098293863001,
@@ -1013,7 +1013,7 @@
    "dist_1": 0.09103641456582623,
    "dist_dernier": 0.45462184873949574,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.015334245586346329,
    "R": 0.0532051443873317,
@@ -1022,7 +1022,7 @@
    "nb_heures": 24,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 36.63
+   "cours": 36.65
   },
   {
    "symbole": "VET",
@@ -1033,7 +1033,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-26 00:00:00+00:00",
-   "x0": 2605,
+   "x0": 2604,
    "entree": 0.004837,
    "stop": 0.0032939999999999983,
    "risque": 0.3189993797808563,
@@ -1041,7 +1041,7 @@
    "dist_1": 0.24167872648335753,
    "dist_dernier": 0.724105850733926,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.038724145401838106,
    "R": -0.12139254135365567,
@@ -1050,7 +1050,7 @@
    "nb_heures": 120,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.004676
+   "cours": 0.004642
   },
   {
    "symbole": "APT",
@@ -1061,7 +1061,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 0.3932,
    "stop": 0.20920000000000016,
    "risque": 0.4679552390640891,
@@ -1069,7 +1069,7 @@
    "dist_1": 0.07604272634791442,
    "dist_dernier": 1.0549338758901325,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.018749815799663172,
    "R": -0.04006754115449764,
@@ -1078,7 +1078,7 @@
    "nb_heures": 72,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.3882
+   "cours": 0.3878
   },
   {
    "symbole": "TIA",
@@ -1089,7 +1089,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-27 00:00:00+00:00",
-   "x0": 2611,
+   "x0": 2610,
    "entree": 0.3366,
    "stop": 0.1798142857142857,
    "risque": 0.46579237755708347,
@@ -1097,7 +1097,7 @@
    "dist_1": 0.14497920380273333,
    "dist_dernier": 1.0885323826500297,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.017415739340873038,
    "R": -0.03738948978128934,
@@ -1106,7 +1106,7 @@
    "nb_heures": 96,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.3435
+   "cours": 0.3396
   },
   {
    "symbole": "FET",
@@ -1117,7 +1117,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 0.1268,
    "stop": 0.09368666666666665,
    "risque": 0.26114616193480555,
@@ -1125,7 +1125,7 @@
    "dist_1": 0.0654574132492114,
    "dist_dernier": 0.790615141955836,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.030332443581654767,
    "R": -0.11615121339300855,
@@ -1145,7 +1145,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-23 00:00:00+00:00",
-   "x0": 2587,
+   "x0": 2586,
    "entree": 0.182,
    "stop": 0.15056666666666663,
    "risque": 0.1727106227106229,
@@ -1153,7 +1153,7 @@
    "dist_1": 0.16428571428571437,
    "dist_dernier": 1.104945054945055,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.05573657112118657,
    "R": -0.322716519959362,
@@ -1162,7 +1162,7 @@
    "nb_heures": 192,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.1751
+   "cours": 0.1754
   },
   {
    "symbole": "KITE",
@@ -1190,7 +1190,7 @@
    "nb_heures": 2808,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.1134
+   "cours": 0.1146
   },
   {
    "symbole": "SEI",
@@ -1201,7 +1201,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-18 00:00:00+00:00",
-   "x0": 2557,
+   "x0": 2556,
    "entree": 0.04034,
    "stop": 0.031205000000000004,
    "risque": 0.2264501735250371,
@@ -1209,7 +1209,7 @@
    "dist_1": 0.17972235994050578,
    "dist_dernier": 0.688274665344571,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.08759757842554061,
    "R": -0.3868293720510465,
@@ -1218,7 +1218,7 @@
    "nb_heures": 312,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.03724
+   "cours": 0.03705
   },
   {
    "symbole": "XPL",
@@ -1246,7 +1246,7 @@
    "nb_heures": 312,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.04778
+   "cours": 0.04786
   },
   {
    "symbole": "STRK",
@@ -1257,7 +1257,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-26 00:00:00+00:00",
-   "x0": 2605,
+   "x0": 2604,
    "entree": 0.03111,
    "stop": 0.02565,
    "risque": 0.1755062680810029,
@@ -1265,7 +1265,7 @@
    "dist_1": 0.3657987785278045,
    "dist_dernier": 2.202507232401157,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.04883448277855207,
    "R": -0.27824922330416757,
@@ -1274,7 +1274,7 @@
    "nb_heures": 120,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.02903
+   "cours": 0.02882
   },
   {
    "symbole": "LDO",
@@ -1285,7 +1285,7 @@
    "forme": "biseau",
    "btc": true,
    "date_entree": "2026-08-24 00:00:00+00:00",
-   "x0": 2041,
+   "x0": 2040,
    "entree": 0.4005,
    "stop": 0.220984,
    "risque": 0.4482297128589263,
@@ -1293,7 +1293,7 @@
    "dist_1": 0.20549313358302124,
    "dist_dernier": 0.4744069912609239,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.0797449741269966,
    "R": -0.17791095020979825,
@@ -1302,7 +1302,7 @@
    "nb_heures": 2376,
    "div_rsi": false,
    "volume_fort": true,
-   "cours": 0.2428
+   "cours": 0.2419
   },
   {
    "symbole": "RUNE",
@@ -1313,7 +1313,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-26 00:00:00+00:00",
-   "x0": 2605,
+   "x0": 2604,
    "entree": 0.549,
    "stop": 0.3938571428571428,
    "risque": 0.2825917252146762,
@@ -1321,7 +1321,7 @@
    "dist_1": 0.02914389799635675,
    "dist_dernier": 0.35519125683060104,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.045872160626259095,
    "R": 0.1623266236525908,
@@ -1330,7 +1330,7 @@
    "nb_heures": 120,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.588
+   "cours": 0.576
   },
   {
    "symbole": "GRT",
@@ -1341,7 +1341,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-16 00:00:00+00:00",
-   "x0": 2545,
+   "x0": 2544,
    "entree": 0.01695,
    "stop": 0.013961428571428574,
    "risque": 0.17631689844079207,
@@ -1349,7 +1349,7 @@
    "dist_1": 0.1752212389380532,
    "dist_dernier": 0.6926253687315636,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.026138463306604742,
    "R": -0.1482470684191518,
@@ -1358,7 +1358,7 @@
    "nb_heures": 360,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.01663
+   "cours": 0.01653
   },
   {
    "symbole": "OP",
@@ -1369,7 +1369,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 0.0715,
    "stop": 0.03593333333333333,
    "risque": 0.49743589743589745,
@@ -1377,7 +1377,7 @@
    "dist_1": 0.15944055944055946,
    "dist_dernier": 1.0433566433566437,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.006185422968639442,
    "R": -0.01243461318437826,
@@ -1386,7 +1386,7 @@
    "nb_heures": 72,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.0739
+   "cours": 0.0733
   },
   {
    "symbole": "IOTA",
@@ -1397,7 +1397,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 0.0326,
    "stop": 0.027185714285714282,
    "risque": 0.16608238387379495,
@@ -1405,7 +1405,7 @@
    "dist_1": 0.19631901840490817,
    "dist_dernier": 0.5736196319018405,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.05097969515147405,
    "R": -0.3069542594608542,
@@ -1414,7 +1414,7 @@
    "nb_heures": 72,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.0318
+   "cours": 0.0315
   },
   {
    "symbole": "THETA",
@@ -1425,7 +1425,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-26 00:00:00+00:00",
-   "x0": 2605,
+   "x0": 2604,
    "entree": 0.1299,
    "stop": 0.11457692307692308,
    "risque": 0.11796056137857516,
@@ -1433,7 +1433,7 @@
    "dist_1": 0.17474980754426506,
    "dist_dernier": 0.47305619707467317,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.027965106487046754,
    "R": 0.23707166327648535,
@@ -1442,7 +1442,7 @@
    "nb_heures": 120,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.1357
+   "cours": 0.1348
   },
   {
    "symbole": "JTO",
@@ -1453,7 +1453,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 0.2408,
    "stop": 0.17256470588235295,
    "risque": 0.2833691616181355,
@@ -1461,7 +1461,7 @@
    "dist_1": 0.14451827242524917,
    "dist_dernier": 1.9298172757475087,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.01650384499221691,
    "R": -0.058241499879430315,
@@ -1470,7 +1470,7 @@
    "nb_heures": 72,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.2397
+   "cours": 0.2386
   },
   {
    "symbole": "S",
@@ -1481,7 +1481,7 @@
    "forme": "canal parallèle",
    "btc": true,
    "date_entree": "2026-08-09 00:00:00+00:00",
-   "x0": 1951,
+   "x0": 1950,
    "entree": 0.02364,
    "stop": 0.020725454545454547,
    "risque": 0.12328872481156744,
@@ -1489,7 +1489,7 @@
    "dist_1": 0.2127749576988156,
    "dist_dernier": 2.6336717428087986,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.7004451132623724,
    "R": 5.681339589917259,
@@ -1498,7 +1498,7 @@
    "nb_heures": 2736,
    "div_rsi": false,
    "volume_fort": true,
-   "cours": 0.02855
+   "cours": 0.02817
   },
   {
    "symbole": "S",
@@ -1509,7 +1509,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 0.02857,
    "stop": 0.020603846153846157,
    "risque": 0.27882932608168864,
@@ -1517,7 +1517,7 @@
    "dist_1": 0.21876093804690222,
    "dist_dernier": 0.9166958347917395,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.0014951796540876305,
    "R": 0.005362347193170017,
@@ -1526,7 +1526,7 @@
    "nb_heures": 72,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.02855
+   "cours": 0.02817
   },
   {
    "symbole": "AXS",
@@ -1537,7 +1537,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-27 00:00:00+00:00",
-   "x0": 2611,
+   "x0": 2610,
    "entree": 0.648,
    "stop": 0.516090909090909,
    "risque": 0.20356341189674532,
@@ -1545,7 +1545,7 @@
    "dist_1": 0.095679012345679,
    "dist_dernier": 0.8310185185185186,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.004162504162504188,
    "R": 0.02044819412152298,
@@ -1554,7 +1554,7 @@
    "nb_heures": 96,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.655
+   "cours": 0.652
   },
   {
    "symbole": "NEO",
@@ -1565,7 +1565,7 @@
    "forme": "biseau",
    "btc": true,
    "date_entree": "2026-09-14 00:00:00+00:00",
-   "x0": 2167,
+   "x0": 2166,
    "entree": 2.269,
    "stop": 1.4589850746268653,
    "risque": 0.35699203410010344,
@@ -1573,7 +1573,7 @@
    "dist_1": 0.04627589246364039,
    "dist_dernier": 0.5218157778757162,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.12955224590306114,
    "R": -0.36289954264563123,
@@ -1582,7 +1582,7 @@
    "nb_heures": 1872,
    "div_rsi": false,
    "volume_fort": true,
-   "cours": 1.568
+   "cours": 1.563
   },
   {
    "symbole": "NEO",
@@ -1593,7 +1593,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-23 00:00:00+00:00",
-   "x0": 2587,
+   "x0": 2586,
    "entree": 1.543,
    "stop": 1.4753333333333334,
    "risque": 0.04385396413912284,
@@ -1601,7 +1601,7 @@
    "dist_1": 0.05767984445884644,
    "dist_dernier": 0.46889176928062204,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.0019980019980019303,
    "R": -0.04556035097906873,
@@ -1610,7 +1610,7 @@
    "nb_heures": 192,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 1.568
+   "cours": 1.563
   },
   {
    "symbole": "SAND",
@@ -1621,7 +1621,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-27 00:00:00+00:00",
-   "x0": 2611,
+   "x0": 2610,
    "entree": 0.03469,
    "stop": 0.02913714285714286,
    "risque": 0.1600708314458673,
@@ -1629,7 +1629,7 @@
    "dist_1": 0.06658979533006626,
    "dist_dernier": 0.5432401268377054,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.012354897912695395,
    "R": -0.07718394289014216,
@@ -1638,7 +1638,7 @@
    "nb_heures": 96,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.03446
+   "cours": 0.03452
   },
   {
    "symbole": "B",
@@ -1649,7 +1649,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-04 00:00:00+00:00",
-   "x0": 2473,
+   "x0": 2472,
    "entree": 0.12978,
    "stop": 0.07437263157894737,
    "risque": 0.42693302836378977,
@@ -1657,7 +1657,7 @@
    "dist_1": 0.18693173062105095,
    "dist_dernier": 0.5595623362613653,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.26760895138148943,
    "R": -0.6268171671025174,
@@ -1666,7 +1666,7 @@
    "nb_heures": 648,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.09879
+   "cours": 0.09794
   },
   {
    "symbole": "AWE",
@@ -1677,7 +1677,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-19 00:00:00+00:00",
-   "x0": 2563,
+   "x0": 2562,
    "entree": 0.05666,
    "stop": 0.04905666666666667,
    "risque": 0.13419225791269554,
@@ -1685,7 +1685,7 @@
    "dist_1": 0.02312036710201193,
    "dist_dernier": 0.2539710554182846,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.06024120602306254,
    "R": -0.44891715036388324,
@@ -1694,7 +1694,7 @@
    "nb_heures": 288,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.05026
+   "cours": 0.05003
   },
   {
    "symbole": "GLM",
@@ -1705,7 +1705,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-27 00:00:00+00:00",
-   "x0": 2611,
+   "x0": 2610,
    "entree": 0.0945,
    "stop": 0.08457499999999998,
    "risque": 0.1050264550264552,
@@ -1713,7 +1713,7 @@
    "dist_1": 0.032804232804232836,
    "dist_dernier": 0.36031746031746037,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.0012758669901529185,
    "R": 0.012148053457879154,
@@ -1722,7 +1722,7 @@
    "nb_heures": 96,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.0945
+   "cours": 0.0939
   },
   {
    "symbole": "DBR",
@@ -1733,7 +1733,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-17 00:00:00+00:00",
-   "x0": 2551,
+   "x0": 2550,
    "entree": 0.01269,
    "stop": 0.010076551724137933,
    "risque": 0.20594549061166798,
@@ -1741,7 +1741,7 @@
    "dist_1": 0.06619385342789608,
    "dist_dernier": 0.4018912529550829,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.12462006079027362,
    "R": 0.6051118692628135,
@@ -1750,35 +1750,7 @@
    "nb_heures": 336,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.01415
-  },
-  {
-   "symbole": "SNX",
-   "paire": "SNX/USDT",
-   "source": "Binance",
-   "tf_figure": "Daily",
-   "taille": "très petite",
-   "forme": "canal parallèle",
-   "btc": false,
-   "date_entree": "2026-11-20 00:00:00+00:00",
-   "x0": 2569,
-   "entree": 0.1656,
-   "stop": 0.12832222222222223,
-   "risque": 0.2251073537305421,
-   "nb_paliers": 4,
-   "dist_1": 0.048913043478260754,
-   "dist_dernier": 0.35537439613526556,
-   "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
-   "date_sortie": "2026-11-30 20:00:00+00:00",
-   "pct": -0.13819875776397517,
-   "R": -0.613923781136896,
-   "raison": "en cours",
-   "paliers_atteints": 0,
-   "nb_heures": 264,
-   "div_rsi": false,
-   "volume_fort": true,
-   "cours": 0.1485
+   "cours": 0.01419
   },
   {
    "symbole": "NPC",
@@ -1789,7 +1761,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-26 00:00:00+00:00",
-   "x0": 2605,
+   "x0": 2604,
    "entree": 0.010946,
    "stop": 0.007945,
    "risque": 0.27416407820208283,
@@ -1797,7 +1769,7 @@
    "dist_1": 0.21304586150191862,
    "dist_dernier": 0.7483555636762291,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.07739976084576838,
    "R": -0.2823118234647721,
@@ -1806,7 +1778,35 @@
    "nb_heures": 120,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.010585
+   "cours": 0.010685
+  },
+  {
+   "symbole": "SNX",
+   "paire": "SNX/USDT",
+   "source": "Binance",
+   "tf_figure": "Daily",
+   "taille": "très petite",
+   "forme": "canal parallèle",
+   "btc": false,
+   "date_entree": "2026-11-20 00:00:00+00:00",
+   "x0": 2568,
+   "entree": 0.1656,
+   "stop": 0.12832222222222223,
+   "risque": 0.2251073537305421,
+   "nb_paliers": 4,
+   "dist_1": 0.048913043478260754,
+   "dist_dernier": 0.35537439613526556,
+   "sortie_type": "Paliers égaux (milieu de chaque FVG)",
+   "x_sortie": 2633,
+   "date_sortie": "2026-11-30 20:00:00+00:00",
+   "pct": -0.13819875776397517,
+   "R": -0.613923781136896,
+   "raison": "en cours",
+   "paliers_atteints": 0,
+   "nb_heures": 264,
+   "div_rsi": false,
+   "volume_fort": true,
+   "cours": 0.1475
   },
   {
    "symbole": "SFP",
@@ -1817,7 +1817,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-27 00:00:00+00:00",
-   "x0": 2611,
+   "x0": 2610,
    "entree": 0.1723,
    "stop": 0.1560923076923077,
    "risque": 0.09406669940622352,
@@ -1825,7 +1825,7 @@
    "dist_1": 0.04759141033081815,
    "dist_dernier": 0.4820081253627395,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.036172185330629936,
    "R": -0.38453762658793533,
@@ -1834,7 +1834,7 @@
    "nb_heures": 96,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.1707
+   "cours": 0.1683
   },
   {
    "symbole": "RSR",
@@ -1845,7 +1845,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-27 00:00:00+00:00",
-   "x0": 2611,
+   "x0": 2610,
    "entree": 0.001273,
    "stop": 0.001086,
    "risque": 0.14689709347996865,
@@ -1853,7 +1853,7 @@
    "dist_1": 0.3362136684996073,
    "dist_dernier": 0.4846818538884523,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.0278692242557127,
    "R": -0.1897193715375521,
@@ -1862,7 +1862,7 @@
    "nb_heures": 96,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.001247
+   "cours": 0.001238
   },
   {
    "symbole": "SUPER",
@@ -1873,7 +1873,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-27 00:00:00+00:00",
-   "x0": 2611,
+   "x0": 2610,
    "entree": 0.1162,
    "stop": 0.09110769230769232,
    "risque": 0.21594068582020376,
@@ -1881,7 +1881,7 @@
    "dist_1": 0.058519793459552494,
    "dist_dernier": 0.7525817555938037,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.007151196479939892,
    "R": -0.033116484986502784,
@@ -1890,7 +1890,7 @@
    "nb_heures": 96,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.116
+   "cours": 0.1164
   },
   {
    "symbole": "ORCA",
@@ -1901,7 +1901,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-26 00:00:00+00:00",
-   "x0": 2605,
+   "x0": 2604,
    "entree": 1.18,
    "stop": 0.8388148148148148,
    "risque": 0.2891399874450722,
@@ -1909,7 +1909,7 @@
    "dist_1": 0.20932203389830528,
    "dist_dernier": 0.8826271186440677,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.05805127076313532,
    "R": 0.20077219784123876,
@@ -1918,7 +1918,7 @@
    "nb_heures": 120,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 1.253
+   "cours": 1.247
   },
   {
    "symbole": "ATH",
@@ -1929,7 +1929,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-27 00:00:00+00:00",
-   "x0": 2611,
+   "x0": 2610,
    "entree": 0.003692,
    "stop": 0.0031836666666666667,
    "risque": 0.13768508486818345,
@@ -1937,7 +1937,7 @@
    "dist_1": 0.4106175514626218,
    "dist_dernier": 0.5299295774647887,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.002268316732021991,
    "R": -0.01647467286811513,
@@ -1946,35 +1946,7 @@
    "nb_heures": 96,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.003718
-  },
-  {
-   "symbole": "GALA",
-   "paire": "GALA/USDT",
-   "source": "Binance",
-   "tf_figure": "Daily",
-   "taille": "petite",
-   "forme": "biseau",
-   "btc": false,
-   "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
-   "entree": 0.001437,
-   "stop": 0.001103857142857143,
-   "risque": 0.2318321900785365,
-   "nb_paliers": 4,
-   "dist_1": 0.1440501043841338,
-   "dist_dernier": 0.6336116910229646,
-   "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
-   "date_sortie": "2026-11-30 20:00:00+00:00",
-   "pct": -0.031167162691170813,
-   "R": -0.134438460338974,
-   "raison": "en cours",
-   "paliers_atteints": 0,
-   "nb_heures": 72,
-   "div_rsi": false,
-   "volume_fort": false,
-   "cours": 0.001406
+   "cours": 0.003672
   },
   {
    "symbole": "APE",
@@ -1985,7 +1957,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-27 00:00:00+00:00",
-   "x0": 2611,
+   "x0": 2610,
    "entree": 0.0723,
    "stop": 0.06194285714285715,
    "risque": 0.14325232167555818,
@@ -1993,7 +1965,7 @@
    "dist_1": 0.06224066390041472,
    "dist_dernier": 0.9502074688796682,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.021323075264983893,
    "R": -0.14884977091873586,
@@ -2002,7 +1974,7 @@
    "nb_heures": 96,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.0723
+   "cours": 0.072
   },
   {
    "symbole": "EGLD",
@@ -2013,7 +1985,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-30 00:00:00+00:00",
-   "x0": 2629,
+   "x0": 2628,
    "entree": 2.174,
    "stop": 1.7862857142857145,
    "risque": 0.17834143777106048,
@@ -2021,7 +1993,7 @@
    "dist_1": 0.06531738730450787,
    "dist_dernier": 0.9951701931922725,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.03472700252829064,
    "R": 0.1947220060705701,
@@ -2030,7 +2002,35 @@
    "nb_heures": 24,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 2.315
+   "cours": 2.291
+  },
+  {
+   "symbole": "GALA",
+   "paire": "GALA/USDT",
+   "source": "Binance",
+   "tf_figure": "Daily",
+   "taille": "petite",
+   "forme": "biseau",
+   "btc": false,
+   "date_entree": "2026-11-28 00:00:00+00:00",
+   "x0": 2616,
+   "entree": 0.001437,
+   "stop": 0.001103857142857143,
+   "risque": 0.2318321900785365,
+   "nb_paliers": 4,
+   "dist_1": 0.1440501043841338,
+   "dist_dernier": 0.6336116910229646,
+   "sortie_type": "Paliers égaux (milieu de chaque FVG)",
+   "x_sortie": 2633,
+   "date_sortie": "2026-11-30 20:00:00+00:00",
+   "pct": -0.031167162691170813,
+   "R": -0.134438460338974,
+   "raison": "en cours",
+   "paliers_atteints": 0,
+   "nb_heures": 72,
+   "div_rsi": false,
+   "volume_fort": false,
+   "cours": 0.001387
   },
   {
    "symbole": "ZEN",
@@ -2041,7 +2041,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 3.724,
    "stop": 2.851142857142857,
    "risque": 0.234386987877858,
@@ -2049,7 +2049,7 @@
    "dist_1": 0.14124597207303968,
    "dist_dernier": 0.6846133190118153,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.007649707971941977,
    "R": 0.03263708468291054,
@@ -2058,7 +2058,7 @@
    "nb_heures": 72,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 3.875
+   "cours": 3.847
   },
   {
    "symbole": "ZK",
@@ -2069,7 +2069,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-26 00:00:00+00:00",
-   "x0": 2605,
+   "x0": 2604,
    "entree": 0.00643,
    "stop": 0.005572000000000001,
    "risque": 0.13343701399688934,
@@ -2077,7 +2077,7 @@
    "dist_1": 0.013996889580093264,
    "dist_dernier": 1.0264385692068427,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.04902671201271498,
    "R": -0.36741463664540547,
@@ -2086,7 +2086,7 @@
    "nb_heures": 120,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.00624
+   "cours": 0.00616
   },
   {
    "symbole": "ZRX",
@@ -2097,7 +2097,7 @@
    "forme": "biseau",
    "btc": true,
    "date_entree": "2026-08-21 00:00:00+00:00",
-   "x0": 2023,
+   "x0": 2022,
    "entree": 0.0854,
    "stop": 0.0607263157894737,
    "risque": 0.2889190188586218,
@@ -2105,7 +2105,7 @@
    "dist_1": 0.7330210772833723,
    "dist_dernier": 0.7359484777517562,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.07211523839158485,
    "R": -0.24960363868213659,
@@ -2114,7 +2114,7 @@
    "nb_heures": 2448,
    "div_rsi": false,
    "volume_fort": true,
-   "cours": 0.0797
+   "cours": 0.0795
   },
   {
    "symbole": "ZRX",
@@ -2125,7 +2125,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-26 00:00:00+00:00",
-   "x0": 2605,
+   "x0": 2604,
    "entree": 0.0785,
    "stop": 0.06801428571428572,
    "risque": 0.13357597816196534,
@@ -2133,7 +2133,7 @@
    "dist_1": 0.05222929936305731,
    "dist_dernier": 0.42165605095541414,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": 0.009444059125587989,
    "R": 0.070701777786248,
@@ -2142,7 +2142,7 @@
    "nb_heures": 120,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.0797
+   "cours": 0.0795
   },
   {
    "symbole": "0G",
@@ -2170,35 +2170,7 @@
    "nb_heures": 48,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.1058
-  },
-  {
-   "symbole": "W",
-   "paire": "W/USDT",
-   "source": "Binance",
-   "tf_figure": "Daily",
-   "taille": "petite",
-   "forme": "canal parallèle",
-   "btc": true,
-   "date_entree": "2026-08-12 00:00:00+00:00",
-   "x0": 1969,
-   "entree": 0.00844,
-   "stop": 0.006981739130434783,
-   "risque": 0.17277972388213472,
-   "nb_paliers": 4,
-   "dist_1": 0.0308056872037914,
-   "dist_dernier": 3.4786729857819907,
-   "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
-   "date_sortie": "2026-11-30 20:00:00+00:00",
-   "pct": 0.615840912641861,
-   "R": 3.564312401968935,
-   "raison": "en cours",
-   "paliers_atteints": 2,
-   "nb_heures": 2664,
-   "div_rsi": false,
-   "volume_fort": false,
-   "cours": 0.00928
+   "cours": 0.1059
   },
   {
    "symbole": "TAG",
@@ -2209,7 +2181,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-10-29 00:00:00+00:00",
-   "x0": 2437,
+   "x0": 2436,
    "entree": 0.0008274,
    "stop": 0.00039265000000000003,
    "risque": 0.5254411409233745,
@@ -2217,7 +2189,7 @@
    "dist_1": 0.3023930384336475,
    "dist_dernier": 0.37811215856901126,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.31066214423719873,
    "R": -0.5912406167725318,
@@ -2226,7 +2198,35 @@
    "nb_heures": 792,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.0005638
+   "cours": 0.0005825
+  },
+  {
+   "symbole": "W",
+   "paire": "W/USDT",
+   "source": "Binance",
+   "tf_figure": "Daily",
+   "taille": "petite",
+   "forme": "canal parallèle",
+   "btc": true,
+   "date_entree": "2026-08-12 00:00:00+00:00",
+   "x0": 1968,
+   "entree": 0.00844,
+   "stop": 0.006981739130434783,
+   "risque": 0.17277972388213472,
+   "nb_paliers": 4,
+   "dist_1": 0.0308056872037914,
+   "dist_dernier": 3.4786729857819907,
+   "sortie_type": "Paliers égaux (milieu de chaque FVG)",
+   "x_sortie": 2633,
+   "date_sortie": "2026-11-30 20:00:00+00:00",
+   "pct": 0.615840912641861,
+   "R": 3.564312401968935,
+   "raison": "en cours",
+   "paliers_atteints": 2,
+   "nb_heures": 2664,
+   "div_rsi": false,
+   "volume_fort": false,
+   "cours": 0.00915
   },
   {
    "symbole": "WAL",
@@ -2254,7 +2254,7 @@
    "nb_heures": 2448,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 0.02284
+   "cours": 0.02262
   },
   {
    "symbole": "WAL",
@@ -2282,7 +2282,7 @@
    "nb_heures": 72,
    "div_rsi": false,
    "volume_fort": true,
-   "cours": 0.02284
+   "cours": 0.02262
   },
   {
    "symbole": "RED",
@@ -2293,7 +2293,7 @@
    "forme": "biseau",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 0.1039,
    "stop": 0.0887,
    "risque": 0.1462945139557267,
@@ -2301,7 +2301,7 @@
    "dist_1": 0.11164581328200196,
    "dist_dernier": 0.45283926852742984,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.04522234262368996,
    "R": -0.3091185130658806,
@@ -2310,7 +2310,7 @@
    "nb_heures": 72,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.1034
+   "cours": 0.1037
   },
   {
    "symbole": "ESP",
@@ -2338,7 +2338,7 @@
    "nb_heures": 72,
    "div_rsi": true,
    "volume_fort": false,
-   "cours": 0.0794
+   "cours": 0.07943
   },
   {
    "symbole": "LPT",
@@ -2349,7 +2349,7 @@
    "forme": "canal parallèle",
    "btc": false,
    "date_entree": "2026-11-28 00:00:00+00:00",
-   "x0": 2617,
+   "x0": 2616,
    "entree": 1.104,
    "stop": 0.7844285714285713,
    "risque": 0.2894668737060044,
@@ -2357,7 +2357,7 @@
    "dist_1": 0.0253623188405796,
    "dist_dernier": 0.5036231884057969,
    "sortie_type": "Paliers égaux (milieu de chaque FVG)",
-   "x_sortie": 2634,
+   "x_sortie": 2633,
    "date_sortie": "2026-11-30 20:00:00+00:00",
    "pct": -0.023693697606740893,
    "R": -0.08185288113763678,
@@ -2366,7 +2366,7 @@
    "nb_heures": 72,
    "div_rsi": false,
    "volume_fort": false,
-   "cours": 1.08
+   "cours": 1.073
   }
  ],
  "termines": []
