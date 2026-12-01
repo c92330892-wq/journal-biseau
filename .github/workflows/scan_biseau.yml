@@ -1,0 +1,41 @@
+name: Scan Biseau
+on:
+  schedule:
+    - cron: "20 0 * * *"      # chaque nuit 20 min après la clôture Daily (01h20 à Paris en hiver)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: depot-data
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Installation
+        run: pip install -q ccxt pandas numpy matplotlib requests
+      - name: Scan
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NOTIF_SUIVI: "1"
+        run: python biseau.py
+      - name: Sauvegarde des resultats
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add data/biseau_*.json data/biseau_rapport.html
+          git commit -m "Scan biseau $(date -u +%F)" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q && git push -q && exit 0
+            sleep 10
+          done
+          exit 1
+      - name: Alerte en cas d'echec
+        if: failure()
+        run: |
+          curl -s -H "Title: Biseau - echec du scan" -d "Voir l'onglet Actions du depot" "https://ntfy.sh/${{ secrets.NTFY_TOPIC }}"
