@@ -1316,6 +1316,7 @@ CACHE = os.path.join(DOSSIER, "_cache_biseau.pkl")
 ETAT = os.path.join(DOSSIER, "biseau_etat.json")
 NTFY = os.environ.get("NTFY_TOPIC", "").strip()
 NOTIF_SUIVI = os.environ.get("NOTIF_SUIVI", "1") == "1"
+ALERTE_PROCHE_PCT = float(os.environ.get("ALERTE_PROCHE_PCT", "3"))   # alerte « cassure proche » si le cours est à moins de X % du niveau
 
 def ntfy(titre, texte, prio=3, tags=None):
     print(f"[notif p{prio}] {titre}\n   {texte}")
@@ -1383,6 +1384,32 @@ def scan_auto():
                          f"Résultat {r['pct'] * 100:+.1f} % (frais compris) · {k}/{r['nb_paliers']} paliers · "
                          f"entré le {r['date_entree']:%d/%m/%y}.", 3, ["checkered_flag"])
             etat["suivi"][i] = {"k": k, "fini": bool(fini)}
+    # 2 bis. alertes « cassure proche » (une seule par biseau et par jour), seulement s'il y a au moins un palier
+    try:
+        F = figures_en_formation(donnees, btc)
+    except Exception as e:
+        print("  ! figures en formation :", e); F = []
+    aujourdhui = f"{maint:%Y-%m-%d}"
+    alertes = {k: v for k, v in etat.get("alertes", {}).items() if v >= f"{(maint - timedelta(days=3)):%Y-%m-%d}"}
+    for fg in F:
+        if fg["nb_paliers"] < 1 or fg["distance_pct"] > ALERTE_PROCHE_PCT:
+            continue
+        cle = f"{fg['symbole']}|{fg['taille']}|{aujourdhui}"
+        if cle in alertes:
+            continue
+        alertes[cle] = aujourdhui
+        if premier:
+            continue
+        au_dessus = fg["distance_pct"] <= 0
+        hors = "" if etat_btc else " (BTC baissier : hors règle)"
+        ntfy(f"Biseau · {fg['crypto']} · " + ("au-dessus du niveau, à confirmer" if au_dessus else "cassure proche") + hors,
+             f"Cours {fmt(fg['cours'])} · niveau de cassure {fmt(fg['niveau_cassure'])} "
+             f"({'+' if fg['distance_pct'] > 0 else ''}{fg['distance_pct']:.1f} %).\n"
+             f"Signal seulement si la bougie Daily clôture au-dessus (vers 1 h, heure de Paris).\n"
+             f"Si cassure : stop {fmt(fg['stop_si_cassure'])} (−{fg['risque_pct']:.1f} %), {fg['nb_paliers']} palier(s), "
+             f"1er à +{fg['palier1_pct']:.0f} %.", 3, ["eyes"])
+    etat["alertes"] = alertes
+
     # 3. changement d'état de BTC
     if etat.get("btc") is not None and etat_btc is not None and etat["btc"] != etat_btc:
         ntfy(f"Biseau · BTC repasse {'haussier' if etat_btc else 'baissier'}",
@@ -1410,9 +1437,129 @@ def scan_auto():
                         for r in D.to_dict("records")] if len(D) else []
     json.dump({"scan": str(maint), "btc_haussier": etat_btc, "nouveaux": simple(N), "en_cours": simple(E), "termines": simple(C)},
               open(os.path.join(DOSSIER, "biseau_latest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1, default=str)
+    try:
+        exporter_tableau(donnees, btc, etat_btc, N, E, C, maint, F)
+    except Exception as e:
+        print("  ! export tableau de bord :", e)
     if os.path.exists(CACHE):
         os.remove(CACHE)
     print(f"Fini : {len(N)} nouveau(x) signal(aux), {len(E)} trade(s) en cours, {len(C)} terminé(s).")
+
+
+# ---------------------------------------------------------------------
+# 17. FIGURES EN FORMATION (pas encore cassées) + EXPORT POUR LE TABLEAU DE BORD
+# ---------------------------------------------------------------------
+def figures_en_formation(donnees, btc):
+    res = []
+    for sym, info in donnees.items():
+        d4 = jours_complets(info["df"]); d1 = reech_1d(d4)
+        if len(d1) < 60:
+            continue
+        o, h, l, c = (d1[k].values for k in ("open", "high", "low", "close"))
+        a1, a4 = atr(d1), atr(d4)
+        tout = []
+        for ech in ECHELLES["1d"]:
+            for w in detecter_echelle(o, h, l, c, a1, ech, "1d"):
+                if w["issue"] == "en cours":
+                    w["taille"] = ech["nom"]; tout.append(w)
+        garde = []
+        for f in sorted(tout, key=lambda f: -f["K"]):        # figure contenue dans une plus grande : écartée (sauf 2x plus pentue)
+            if any(g["S"] <= f["S"] and abs(f["su"] / f["h_r"]) < PENTE_DISTINCTE * abs(g["su"] / g["h_r"]) for g in garde):
+                continue
+            garde.append(f)
+        t = len(c) - 1
+        cours = info["df"]["close"].values[-1]
+        for f in garde:
+            niveau = Uf(f, t + 1) + CASSURE_ATR * a1[t]         # clôture Daily d'aujourd'hui au-dessus = cassure
+            stop = Lf(f, t + 1)
+            if stop <= 0 or niveau <= 0:
+                continue
+            zones = paliers(d4, d1, a4, a1, d4.index[-1], d1.index[-1], niveau)
+            mil = [(z["bas"] + z["haut"]) / 2 for z in zones]
+            div, _ = infos_filtres(d1, dict(f, fin=t))
+            r6 = lambda x: float(f"{float(x):.6g}")
+            debuts_z = [int(np.searchsorted(d1.index.values, z["ts"].floor("D").to_datetime64())) for z in zones]
+            a0 = max(0, t - 250, min([f["S"] - 15] + [i_ - 3 for i_ in debuts_z]))
+            jour = lambda i: f"{(d1.index[i] if i < len(d1) else d1.index[-1] + pd.Timedelta(days=i - len(d1) + 1)):%Y-%m-%d}"
+            graphe = {"bougies": [[jour(i), r6(o[i]), r6(h[i]), r6(l[i]), r6(c[i])] for i in range(a0, t + 1)],
+                      "ligne_haut": [[jour(f["S"]), r6(Uf(f, f["S"]))], [jour(t + 1), r6(Uf(f, t + 1))]],
+                      "ligne_bas": [[jour(f["S"]), r6(Lf(f, f["S"]))], [jour(t + 1), r6(Lf(f, t + 1))]],
+                      "zones": [{"bas": r6(z["bas"]), "haut": r6(z["haut"]), "tf": z["tf"], "debut": f"{z['ts']:%Y-%m-%d}"} for z in zones]}
+            res.append({"graphe": graphe, "crypto": info["paire"], "symbole": sym, "rang": info.get("rank"), "taille": f["taille"], "forme": f["forme"],
+                        "debut": f"{d1.index[f['S']]:%Y-%m-%d}", "jours": int(t - f["S"]), "cours": float(cours),
+                        "niveau_cassure": float(niveau), "distance_pct": round((niveau / cours - 1) * 100, 2),
+                        "stop_si_cassure": float(stop), "risque_pct": round((niveau - stop) / niveau * 100, 1),
+                        "nb_paliers": len(zones), "palier1_pct": round((mil[0] / niveau - 1) * 100, 1) if mil else None,
+                        "dernier_palier_pct": round((mil[-1] / niveau - 1) * 100, 1) if mil else None,
+                        "paliers": " · ".join(fmt(m) for m in mil), "div_rsi": bool(div),
+                        "contacts": int(f["contacts_haut"] + f["contacts_bas"])})
+    return sorted(res, key=lambda r: r["distance_pct"])
+
+_CACHE_D1 = {}
+def graphe_trade(donnees, r):
+    """Bougies Daily de la figure jusqu'à aujourd'hui + droites jusqu'à la cassure, entrée, stop, paliers (depuis leur bougie)."""
+    sym = r["symbole"]
+    if sym not in _CACHE_D1:
+        _CACHE_D1[sym] = reech_1d(jours_complets(donnees[sym]["df"]))
+    d1 = _CACHE_D1[sym]
+    f = r["_f"]; zones = r["_zones"]
+    o, h, l, c = (d1[k].values for k in ("open", "high", "low", "close"))
+    t = len(d1) - 1
+    if f["fin"] > t:
+        return None
+    r6 = lambda x: float(f"{float(x):.6g}")
+    jour = lambda i: f"{d1.index[min(i, t)]:%Y-%m-%d}"
+    debuts_z = [int(np.searchsorted(d1.index.values, z["ts"].floor("D").to_datetime64())) for z in zones]
+    a0 = max(0, t - 300, min([f["S"] - 15] + [i_ - 3 for i_ in debuts_z]))
+    sortie = None
+    if "date_sortie" in r and r.get("raison") not in ("en cours", "nouveau signal"):
+        sortie = [f"{pd.Timestamp(r['date_sortie']):%Y-%m-%d}", None]
+    return {"bougies": [[jour(i), r6(o[i]), r6(h[i]), r6(l[i]), r6(c[i])] for i in range(a0, t + 1)],
+            "ligne_haut": [[jour(f["S"]), r6(Uf(f, f["S"]))], [jour(f["fin"]), r6(Uf(f, f["fin"]))]],
+            "ligne_bas": [[jour(f["S"]), r6(Lf(f, f["S"]))], [jour(f["fin"]), r6(Lf(f, f["fin"]))]],
+            "zones": [{"bas": r6(z["bas"]), "haut": r6(z["haut"]), "tf": z["tf"], "debut": f"{z['ts']:%Y-%m-%d}"} for z in zones],
+            "entree": [f"{pd.Timestamp(r['date_entree']):%Y-%m-%d}", r6(r["entree"])], "stop": r6(r["stop"]),
+            "cassure": jour(f["fin"]), "sortie": sortie}
+
+def lignes_trades(D, statut, donnees=None):
+    out = []
+    for _, r in (D.iterrows() if len(D) else []):
+        mil = [(z["bas"] + z["haut"]) / 2 for z in r["_zones"]]
+        k = int(r.get("paliers_atteints", 0) or 0)
+        cours = float(r["cours"]) if "cours" in r and pd.notna(r.get("cours")) else float(r["entree"])
+        out.append({"crypto": r["paire"], "symbole": r["symbole"], "statut": statut, "btc": "haussier" if r["btc"] else "baissier",
+                    "conforme": bool(r["btc"]), "date_entree": f"{r['date_entree']:%Y-%m-%d}",
+                    "date_sortie": f"{r['date_sortie']:%Y-%m-%d}" if statut == "terminé" else None,
+                    "entree": float(r["entree"]), "stop": float(r["stop"]), "risque_pct": round(float(r["risque"]) * 100, 1),
+                    "cours": cours, "latent_pct": round((cours / r["entree"] - 1) * 100, 1),
+                    "nb_paliers": int(r["nb_paliers"]), "paliers_atteints": k,
+                    "prochain_palier": float(mil[k]) if k < len(mil) else None,
+                    "paliers": " · ".join(fmt(m) for m in mil),
+                    "palier1_pct": round((mil[0] / r["entree"] - 1) * 100, 1) if mil else None,
+                    "resultat_pct": round(float(r["pct"]) * 100, 2), "fin": r["raison"],
+                    "jours": int(round(float(r.get("nb_heures", 0) or 0) / 24)), "taille": r["taille"],
+                    "div_rsi": bool(r.get("div_rsi", False)), "volume_fort": bool(r.get("volume_fort", False))})
+        if donnees is not None:
+            try:
+                out[-1]["graphe"] = graphe_trade(donnees, r)
+            except Exception as e:
+                print("  ! graphe", r["symbole"], e)
+    return out
+
+def exporter_tableau(donnees, btc, etat_btc, N, E, C, maint, F=None):
+    if F is None:
+        F = figures_en_formation(donnees, btc)
+    if len(N):
+        N = N.assign(cours=N["entree"])
+    fichiers = {"biseau_figures.json": F,
+                "biseau_signaux.json": lignes_trades(N, "nouveau", donnees),
+                "biseau_en_cours.json": lignes_trades(E, "en cours", donnees),
+                "biseau_termines.json": lignes_trades(C, "terminé", donnees),
+                "biseau_info.json": [{"scan_utc": f"{maint:%Y-%m-%d %H:%M}", "btc": "haussier" if etat_btc else "baissier",
+                                      "nb_cryptos": len(donnees), "debut_paper": DEBUT_PAPER, "figures_en_formation": len(F)}]}
+    for nom, rows in fichiers.items():
+        json.dump(rows, open(os.path.join(DOSSIER, nom), "w", encoding="utf-8"), ensure_ascii=False, indent=0, default=str)
+    print(f"Tableau de bord : {len(F)} figure(s) en formation exportée(s).")
 
 if __name__ == "__main__":
     scan_auto()
