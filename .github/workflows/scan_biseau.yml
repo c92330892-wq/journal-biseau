@@ -1,7 +1,7 @@
 name: Scan Biseau
 on:
   schedule:
-    - cron: "20 0 * * *"      # chaque nuit 20 min après la clôture Daily (01h20 à Paris en hiver)
+    - cron: "20 0,6,12,18 * * *"   # toutes les 6 h : 01h20 (après la clôture Daily), 07h20, 13h20, 19h20 à Paris en hiver
   workflow_dispatch:
 permissions:
   contents: write
@@ -23,6 +23,7 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           NOTIF_SUIVI: "1"
+          ALERTE_PROCHE_PCT: "3"
         run: python biseau.py
       - name: Sauvegarde des resultats
         run: |
