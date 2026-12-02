@@ -2,6 +2,7 @@
 {
 "crypto": "币安人生/USDT",
 "symbole": "币安人生",
+"rang": 99,
 "statut": "terminé",
 "btc": "baissier",
 "conforme": false,
@@ -10,8 +11,8 @@
 "entree": 0.464,
 "stop": 0.40248285714285714,
 "risque_pct": 13.3,
-"cours": 0.4575,
-"latent_pct": -1.4,
+"cours": 0.4684,
+"latent_pct": 0.9,
 "nb_paliers": 1,
 "paliers_atteints": 1,
 "prochain_palier": null,
@@ -2724,6 +2725,13 @@
 0.4617,
 0.4516,
 0.4575
+],
+[
+"2026-12-02T04:00",
+0.4579,
+0.4712,
+0.4579,
+0.4684
 ]
 ],
 "ligne_haut": [
