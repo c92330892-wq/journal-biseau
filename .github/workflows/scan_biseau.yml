@@ -22,7 +22,9 @@ jobs:
       - name: Scan
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          NOTIF_SUIVI: "1"
+          NOTIF_SUIVI: "0"
+          NOTIF_PROCHE: "0"
+          NOTIF_BTC: "0"
           ALERTE_PROCHE_PCT: "3"
         run: python biseau.py
       - name: Sauvegarde des resultats
