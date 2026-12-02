@@ -11,8 +11,8 @@
 "entree": 0.464,
 "stop": 0.40248285714285714,
 "risque_pct": 13.3,
-"cours": 0.4684,
-"latent_pct": 0.9,
+"cours": 0.4678,
+"latent_pct": 0.8,
 "nb_paliers": 1,
 "paliers_atteints": 1,
 "prochain_palier": null,
@@ -2732,6 +2732,13 @@
 0.4712,
 0.4579,
 0.4684
+],
+[
+"2026-12-02T08:00",
+0.4681,
+0.4722,
+0.4606,
+0.4678
 ]
 ],
 "ligne_haut": [
