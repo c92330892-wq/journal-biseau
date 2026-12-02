@@ -10,7 +10,7 @@
 "entree": 0.464,
 "stop": 0.40248285714285714,
 "risque_pct": 13.3,
-"cours": 0.4574,
+"cours": 0.4575,
 "latent_pct": -1.4,
 "nb_paliers": 1,
 "paliers_atteints": 1,
@@ -23,6 +23,9 @@
 "taille": "petite",
 "div_rsi": true,
 "volume_fort": true,
+"potentiel_pct": 1.2,
+"ratio": 0.09,
+"note": 1,
 "graphe": {
 "bougies": [
 [
@@ -2714,6 +2717,13 @@
 0.4675,
 0.4567,
 0.4574
+],
+[
+"2026-12-02T00:00",
+0.4575,
+0.4617,
+0.4516,
+0.4575
 ]
 ],
 "ligne_haut": [
