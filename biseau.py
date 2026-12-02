@@ -1315,7 +1315,10 @@ os.makedirs(DOSSIER, exist_ok=True)
 CACHE = os.path.join(DOSSIER, "_cache_biseau.pkl")
 ETAT = os.path.join(DOSSIER, "biseau_etat.json")
 NTFY = os.environ.get("NTFY_TOPIC", "").strip()
-NOTIF_SUIVI = os.environ.get("NOTIF_SUIVI", "1") == "1"
+# Notifications (réglées dans scan_biseau.yml) : par défaut, seulement les signaux d'entrée (conformes et hors règle)
+NOTIF_SUIVI = os.environ.get("NOTIF_SUIVI", "0") == "1"          # paliers atteints et fins de trade
+NOTIF_PROCHE = os.environ.get("NOTIF_PROCHE", "0") == "1"        # alertes « cassure proche » / « à confirmer »
+NOTIF_BTC = os.environ.get("NOTIF_BTC", "0") == "1"              # BTC repasse haussier / baissier
 ALERTE_PROCHE_PCT = float(os.environ.get("ALERTE_PROCHE_PCT", "3"))   # alerte « cassure proche » si le cours est à moins de X % du niveau
 
 def ntfy(titre, texte, prio=3, tags=None):
@@ -1331,9 +1334,39 @@ def ntfy(titre, texte, prio=3, tags=None):
 def ident(sym, ts):
     return f"{sym}_{pd.Timestamp(ts):%Y%m%d}"
 
+# ---------------------------------------------------------------------
+# NOTE DU TRADE (ajoutée le 01/12/2026 · indicative, pas encore validée par un backtest)
+#   Chance d'atteindre un palier selon sa distance à l'entrée (mesurée : top 50, figures Daily, BTC haussier, 2022-2026).
+#   Potentiel pondéré = moyenne des paliers (part égale) de « distance × chance d'être atteint ».
+#   Ratio = potentiel pondéré / risque (distance du stop). ★★★ si ≥ 1 · ★★ si ≥ 0,5 · ★ sinon.
+# ---------------------------------------------------------------------
+PROBA_DISTANCE = [(3, 0.95), (7, 0.92), (15, 0.76), (30, 0.62), (1e9, 0.42)]
+
+def notation(e, stop, milieux):
+    risque = (e - stop) / e * 100
+    if not milieux or risque <= 0:
+        return None, None, None
+    pot = 0.0
+    for m in milieux:
+        d = (m / e - 1) * 100
+        p = next(p_ for lim, p_ in PROBA_DISTANCE if d < lim)
+        pot += p * d / len(milieux)
+    ratio = pot / risque
+    return round(pot, 1), round(ratio, 2), (3 if ratio >= 1 else 2 if ratio >= 0.5 else 1)
+
+def etoiles(n):
+    return "★" * int(n) + "☆" * (3 - int(n)) if n else "-"
+
+def texte_note(e, stop, milieux):
+    pot, ratio, n = notation(e, stop, milieux)
+    if n is None:
+        return ""
+    return f"Note {etoiles(n)} : potentiel pondéré +{pot:.1f} % pour un risque de {(e - stop) / e * 100:.1f} % (ratio {ratio:.2f})\n"
+
 def texte_signal(r):
     pal = " · ".join(f"{fmt((z['bas'] + z['haut']) / 2)} (+{((z['bas'] + z['haut']) / 2 / r['entree'] - 1) * 100:.0f} %)" for z in r["_zones"])
-    return (f"Entrée ≈ {fmt(r['entree'])} (ouverture du jour)\nStop : clôture Daily sous {fmt(r['stop'])} (−{r['risque'] * 100:.1f} %)\n"
+    note = texte_note(r["entree"], r["stop"], [(z["bas"] + z["haut"]) / 2 for z in r["_zones"]])
+    return (note + f"Entrée ≈ {fmt(r['entree'])} (ouverture du jour)\nStop : clôture Daily sous {fmt(r['stop'])} (−{r['risque'] * 100:.1f} %)\n"
             f"Paliers (part égale) : {pal}\nDiv. RSI : {oui(r['div_rsi'])} · Volume fort : {oui(r['volume_fort'])} · "
             f"figure {r['taille']}")
 
@@ -1362,9 +1395,11 @@ def scan_auto():
             continue
         etat["signaux"].append(i)
         if r["btc"]:
-            ntfy(f"Biseau · {r['paire']} · ENTRÉE", texte_signal(r), 4, ["chart_with_upwards_trend"])
+            n_ = notation(r["entree"], r["stop"], [(z["bas"] + z["haut"]) / 2 for z in r["_zones"]])[2]
+            ntfy(f"Biseau · {r['paire']} · {etoiles(n_)} · ENTRÉE", texte_signal(r), 4, ["chart_with_upwards_trend"])
         else:
-            ntfy(f"Biseau · {r['paire']} (hors règle : BTC baissier)", texte_signal(r), 2, ["grey_exclamation"])
+            n_ = notation(r["entree"], r["stop"], [(z["bas"] + z["haut"]) / 2 for z in r["_zones"]])[2]
+            ntfy(f"Biseau · {r['paire']} · {etoiles(n_)} (hors règle : BTC baissier)", texte_signal(r), 2, ["grey_exclamation"])
     # 2. suivi des trades du paper trading : paliers atteints et fins
     if len(T):
         for _, r in T[T["date_entree"] >= debut_paper].iterrows():
@@ -1398,7 +1433,7 @@ def scan_auto():
         if cle in alertes:
             continue
         alertes[cle] = aujourdhui
-        if premier:
+        if premier or not NOTIF_PROCHE:
             continue
         au_dessus = fg["distance_pct"] <= 0
         hors = "" if etat_btc else " (BTC baissier : hors règle)"
@@ -1407,11 +1442,11 @@ def scan_auto():
              f"({'+' if fg['distance_pct'] > 0 else ''}{fg['distance_pct']:.1f} %).\n"
              f"Signal seulement si la bougie Daily clôture au-dessus (vers 1 h, heure de Paris).\n"
              f"Si cassure : stop {fmt(fg['stop_si_cassure'])} (−{fg['risque_pct']:.1f} %), {fg['nb_paliers']} palier(s), "
-             f"1er à +{fg['palier1_pct']:.0f} %.", 3, ["eyes"])
+             f"1er à +{fg['palier1_pct']:.0f} %.\nNote si cassure : {etoiles(fg.get('note'))} (ratio {fg.get('ratio')}).", 3, ["eyes"])
     etat["alertes"] = alertes
 
     # 3. changement d'état de BTC
-    if etat.get("btc") is not None and etat_btc is not None and etat["btc"] != etat_btc:
+    if NOTIF_BTC and etat.get("btc") is not None and etat_btc is not None and etat["btc"] != etat_btc:
         ntfy(f"Biseau · BTC repasse {'haussier' if etat_btc else 'baissier'}",
              "Les nouveaux signaux sont " + ("conformes à la règle." if etat_btc else "hors règle tant que BTC reste sous sa SMA 50."),
              3, ["warning"])
@@ -1495,6 +1530,8 @@ def figures_en_formation(donnees, btc):
                         "dernier_palier_pct": round((mil[-1] / niveau - 1) * 100, 1) if mil else None,
                         "paliers": " · ".join(fmt(m) for m in mil), "div_rsi": bool(div),
                         "contacts": int(f["contacts_haut"] + f["contacts_bas"])})
+            pot, ratio, note = notation(niveau, stop, mil)
+            res[-1].update({"potentiel_pct": pot, "ratio": ratio, "note": note})
     return sorted(res, key=lambda r: r["distance_pct"])
 
 _CACHE_D1 = {}
@@ -1551,6 +1588,8 @@ def lignes_trades(D, statut, donnees=None):
                     "resultat_pct": round(float(r["pct"]) * 100, 2), "fin": r["raison"],
                     "jours": int(round(float(r.get("nb_heures", 0) or 0) / 24)), "taille": r["taille"],
                     "div_rsi": bool(r.get("div_rsi", False)), "volume_fort": bool(r.get("volume_fort", False))})
+        pot, ratio, note = notation(float(r["entree"]), float(r["stop"]), mil)
+        out[-1].update({"potentiel_pct": pot, "ratio": ratio, "note": note})
         if donnees is not None:
             try:
                 out[-1]["graphe"] = graphe_trade(donnees, r)
