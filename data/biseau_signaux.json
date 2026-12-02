@@ -2,7 +2,7 @@
 {
 "crypto": "ZRO/USDT",
 "symbole": "ZRO",
-"rang": 104,
+"rang": 105,
 "statut": "nouveau",
 "btc": "baissier",
 "conforme": false,
@@ -1676,7 +1676,7 @@
 {
 "crypto": "PYTH/USDT",
 "symbole": "PYTH",
-"rang": 108,
+"rang": 109,
 "statut": "nouveau",
 "btc": "baissier",
 "conforme": false,
@@ -10380,7 +10380,7 @@
 {
 "crypto": "NOS/USDT",
 "symbole": "NOS",
-"rang": 536,
+"rang": 538,
 "statut": "nouveau",
 "btc": "baissier",
 "conforme": false,
@@ -13069,7 +13069,7 @@
 {
 "crypto": "AVNT/USDT",
 "symbole": "AVNT",
-"rang": 658,
+"rang": 659,
 "statut": "nouveau",
 "btc": "baissier",
 "conforme": false,
