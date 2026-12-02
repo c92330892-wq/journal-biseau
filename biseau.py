@@ -114,16 +114,16 @@ def requete(url, params=None, essais=4):
 def top_coingecko(n):
     url = "https://api.coingecko.com/api/v3/coins/markets"
     out = []
-    for page in (1, 2):
+    for page in (1, 2, 3, 4):
         try:
             out += requete(url, {"vs_currency": "usd", "order": "market_cap_desc",
                                  "per_page": 250, "page": page}).json()
         except Exception as e:
             if not out:
                 raise
-            print("  ! page 2 CoinGecko indisponible, on continue avec la page 1 :", type(e).__name__)
+            print(f"  ! page {page} CoinGecko indisponible, on continue avec {len(out)} cryptos :", type(e).__name__)
             break
-        if len(out) >= 2 * n:                           # 250 cryptos suffisent largement pour un top 100
+        if len(out) >= max(2 * n if n <= 125 else 1.4 * n, 250):                           # 250 cryptos suffisent largement pour un top 100
             break
         time.sleep(2)
     coins = []
@@ -1117,7 +1117,7 @@ def lancer_filtres(donnees=None):
 #   Affiché pour info (pas de filtre) : BTC haussier/baissier, divergence RSI, volume fort.
 #   À lancer chaque jour après 2 h (heure de Paris), une fois la bougie Daily clôturée.
 # =====================================================================
-TOP_N          = 200
+TOP_N          = int(os.environ.get("TOP_N", "500"))
 JOURS_HISTO    = 140            # 120 j de suivi des trades + marge
 BOUGIES_CHAUFFE = 1800          # ≈ 300 jours avant (grandes figures, FVG Daily anciens)
 DEBUT_PAPER    = "2026-12-01"   # début du paper trading : les trades entrés depuis cette date sont comptés
@@ -1396,10 +1396,12 @@ def scan_auto():
         etat["signaux"].append(i)
         if r["btc"]:
             n_ = notation(r["entree"], r["stop"], [(z["bas"] + z["haut"]) / 2 for z in r["_zones"]])[2]
-            ntfy(f"Biseau · {r['paire']} · {etoiles(n_)} · ENTRÉE", texte_signal(r), 4, ["chart_with_upwards_trend"])
+            rg = donnees.get(r["symbole"], {}).get("rank")
+            ntfy(f"Biseau · #{rg} {r['paire']} · {etoiles(n_)} · ENTRÉE", texte_signal(r), 4, ["chart_with_upwards_trend"])
         else:
             n_ = notation(r["entree"], r["stop"], [(z["bas"] + z["haut"]) / 2 for z in r["_zones"]])[2]
-            ntfy(f"Biseau · {r['paire']} · {etoiles(n_)} (hors règle : BTC baissier)", texte_signal(r), 2, ["grey_exclamation"])
+            rg = donnees.get(r["symbole"], {}).get("rank")
+            ntfy(f"Biseau · #{rg} {r['paire']} · {etoiles(n_)} (hors règle : BTC baissier)", texte_signal(r), 2, ["grey_exclamation"])
     # 2. suivi des trades du paper trading : paliers atteints et fins
     if len(T):
         for _, r in T[T["date_entree"] >= debut_paper].iterrows():
@@ -1576,7 +1578,9 @@ def lignes_trades(D, statut, donnees=None):
         mil = [(z["bas"] + z["haut"]) / 2 for z in r["_zones"]]
         k = int(r.get("paliers_atteints", 0) or 0)
         cours = float(r["cours"]) if "cours" in r and pd.notna(r.get("cours")) else float(r["entree"])
-        out.append({"crypto": r["paire"], "symbole": r["symbole"], "statut": statut, "btc": "haussier" if r["btc"] else "baissier",
+        out.append({"crypto": r["paire"], "symbole": r["symbole"],
+                    "rang": (donnees[r["symbole"]].get("rank") if donnees is not None and r["symbole"] in donnees else None),
+                    "statut": statut, "btc": "haussier" if r["btc"] else "baissier",
                     "conforme": bool(r["btc"]), "date_entree": f"{r['date_entree']:%Y-%m-%d}",
                     "date_sortie": f"{r['date_sortie']:%Y-%m-%d}" if statut == "terminé" else None,
                     "entree": float(r["entree"]), "stop": float(r["stop"]), "risque_pct": round(float(r["risque"]) * 100, 1),
