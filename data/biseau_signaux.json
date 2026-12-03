@@ -2,7 +2,7 @@
 {
 "crypto": "CHEEMS/USDT",
 "symbole": "CHEEMS",
-"rang": 351,
+"rang": 348,
 "statut": "nouveau",
 "btc": "baissier",
 "conforme": false,
@@ -3173,6 +3173,13 @@
 3.215e-07,
 3.056e-07,
 3.056e-07
+],
+[
+"2026-12-03T08:00",
+3.056e-07,
+3.08e-07,
+2.743e-07,
+2.838e-07
 ]
 ],
 "ligne_haut": [
@@ -3223,7 +3230,7 @@
 {
 "crypto": "TRB/USDT",
 "symbole": "TRB",
-"rang": 481,
+"rang": 478,
 "statut": "nouveau",
 "btc": "baissier",
 "conforme": false,
@@ -6296,6 +6303,13 @@
 13.23,
 12.72,
 12.79
+],
+[
+"2026-12-03T08:00",
+12.78,
+12.85,
+12.2,
+12.64
 ]
 ],
 "ligne_haut": [

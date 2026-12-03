@@ -11,8 +11,8 @@
 "entree": 0.464,
 "stop": 0.40248285714285714,
 "risque_pct": 13.3,
-"cours": 0.4481,
-"latent_pct": -3.4,
+"cours": 0.4253,
+"latent_pct": -8.3,
 "nb_paliers": 1,
 "paliers_atteints": 1,
 "prochain_palier": null,
@@ -2781,6 +2781,13 @@
 0.4722,
 0.4451,
 0.4481
+],
+[
+"2026-12-03T08:00",
+0.4484,
+0.4501,
+0.4253,
+0.4253
 ]
 ],
 "ligne_haut": [
@@ -2827,7 +2834,7 @@ null
 {
 "crypto": "MEME/USDT",
 "symbole": "MEME",
-"rang": 530,
+"rang": 544,
 "statut": "terminé",
 "btc": "baissier",
 "conforme": false,
@@ -2836,8 +2843,8 @@ null
 "entree": 0.000291,
 "stop": 0.00021572727272727276,
 "risque_pct": 25.9,
-"cours": 0.000515,
-"latent_pct": 77.0,
+"cours": 0.00047,
+"latent_pct": 61.5,
 "nb_paliers": 5,
 "paliers_atteints": 5,
 "prochain_palier": null,
@@ -5522,6 +5529,13 @@ null
 0.000626,
 0.000505,
 0.000515
+],
+[
+"2026-12-03T08:00",
+0.000515,
+0.000564,
+0.000465,
+0.00047
 ]
 ],
 "ligne_haut": [
