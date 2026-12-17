@@ -11,8 +11,8 @@
 "entree": 95.71,
 "stop": 86.325,
 "risque_pct": 9.8,
-"cours": 90.18,
-"latent_pct": -5.8,
+"cours": 92.22,
+"latent_pct": -3.6,
 "nb_paliers": 5,
 "paliers_atteints": 0,
 "prochain_palier": 107.805,
@@ -2886,6 +2886,20 @@
 90.25,
 86.27,
 90.18
+],
+[
+"2026-12-17T04:00",
+90.18,
+93.53,
+89.53,
+92.7
+],
+[
+"2026-12-17T08:00",
+92.72,
+93.21,
+91.6,
+92.22
 ]
 ],
 "ligne_haut": [
@@ -2969,8 +2983,8 @@ null
 "entree": 0.464,
 "stop": 0.40248285714285714,
 "risque_pct": 13.3,
-"cours": 0.4758,
-"latent_pct": 2.5,
+"cours": 0.4862,
+"latent_pct": 4.8,
 "nb_paliers": 1,
 "paliers_atteints": 1,
 "prochain_palier": null,
@@ -6418,6 +6432,20 @@ null
 0.4841,
 0.474,
 0.4758
+],
+[
+"2026-12-17T04:00",
+0.4757,
+0.4892,
+0.4527,
+0.4888
+],
+[
+"2026-12-17T08:00",
+0.4888,
+0.4944,
+0.4746,
+0.4862
 ]
 ],
 "ligne_haut": [
@@ -6473,8 +6501,8 @@ null
 "entree": 1.105,
 "stop": 0.7324,
 "risque_pct": 33.7,
-"cours": 0.665,
-"latent_pct": -39.8,
+"cours": 0.664,
+"latent_pct": -39.9,
 "nb_paliers": 5,
 "paliers_atteints": 0,
 "prochain_palier": 1.191,
@@ -8795,6 +8823,20 @@ null
 0.67,
 0.647,
 0.665
+],
+[
+"2026-12-17T04:00",
+0.665,
+0.668,
+0.652,
+0.663
+],
+[
+"2026-12-17T08:00",
+0.661,
+0.669,
+0.659,
+0.664
 ]
 ],
 "ligne_haut": [
@@ -8878,8 +8920,8 @@ null
 "entree": 1.3476,
 "stop": 1.0681185185185185,
 "risque_pct": 20.7,
-"cours": 1.12,
-"latent_pct": -16.9,
+"cours": 1.1592,
+"latent_pct": -14.0,
 "nb_paliers": 2,
 "paliers_atteints": 0,
 "prochain_palier": 1.7300499999999999,
@@ -12572,6 +12614,20 @@ null
 1.1284,
 1.1011,
 1.12
+],
+[
+"2026-12-17T04:00",
+1.1201,
+1.1443,
+1.119,
+1.1357
+],
+[
+"2026-12-17T08:00",
+1.135,
+1.1633,
+1.134,
+1.1592
 ]
 ],
 "ligne_haut": [
@@ -12625,7 +12681,7 @@ null
 {
 "crypto": "THETA/USDT",
 "symbole": "THETA",
-"rang": 204,
+"rang": 202,
 "statut": "terminé",
 "btc": "baissier",
 "conforme": false,
@@ -12634,8 +12690,8 @@ null
 "entree": 0.1279,
 "stop": 0.10633076923076923,
 "risque_pct": 16.9,
-"cours": 0.1133,
-"latent_pct": -11.4,
+"cours": 0.116,
+"latent_pct": -9.3,
 "nb_paliers": 3,
 "paliers_atteints": 0,
 "prochain_palier": 0.15465,
@@ -15691,6 +15747,20 @@ null
 0.1134,
 0.1089,
 0.1133
+],
+[
+"2026-12-17T04:00",
+0.1135,
+0.1154,
+0.1133,
+0.1144
+],
+[
+"2026-12-17T08:00",
+0.1144,
+0.1162,
+0.1138,
+0.116
 ]
 ],
 "ligne_haut": [
@@ -15751,7 +15821,7 @@ null
 {
 "crypto": "JELLYJELLY/USDT",
 "symbole": "JELLYJELLY",
-"rang": 294,
+"rang": 297,
 "statut": "terminé",
 "btc": "baissier",
 "conforme": false,
@@ -15760,8 +15830,8 @@ null
 "entree": 0.043921,
 "stop": 0.03091364705882352,
 "risque_pct": 29.6,
-"cours": 0.066172,
-"latent_pct": 50.7,
+"cours": 0.069468,
+"latent_pct": 58.2,
 "nb_paliers": 2,
 "paliers_atteints": 2,
 "prochain_palier": null,
@@ -18768,6 +18838,20 @@ null
 0.068886,
 0.064293,
 0.066172
+],
+[
+"2026-12-17T04:00",
+0.066172,
+0.069728,
+0.064574,
+0.068933
+],
+[
+"2026-12-17T08:00",
+0.068933,
+0.069809,
+0.065501,
+0.069468
 ]
 ],
 "ligne_haut": [
@@ -18821,7 +18905,7 @@ null
 {
 "crypto": "FARTCOIN/USDT",
 "symbole": "FARTCOIN",
-"rang": 295,
+"rang": 314,
 "statut": "terminé",
 "btc": "baissier",
 "conforme": false,
@@ -18830,8 +18914,8 @@ null
 "entree": 0.08342,
 "stop": 0.056999999999999995,
 "risque_pct": 31.7,
-"cours": 0.067,
-"latent_pct": -19.7,
+"cours": 0.06393,
+"latent_pct": -23.4,
 "nb_paliers": 4,
 "paliers_atteints": 0,
 "prochain_palier": 0.09998499999999999,
@@ -23210,6 +23294,20 @@ null
 0.06728,
 0.06224,
 0.067
+],
+[
+"2026-12-17T04:00",
+0.067,
+0.06846,
+0.06664,
+0.06735
+],
+[
+"2026-12-17T08:00",
+0.06735,
+0.07132,
+0.06304,
+0.06393
 ]
 ],
 "ligne_haut": [
@@ -23277,7 +23375,7 @@ null
 {
 "crypto": "PLUME/USDT",
 "symbole": "PLUME",
-"rang": 345,
+"rang": 350,
 "statut": "terminé",
 "btc": "baissier",
 "conforme": false,
@@ -23286,8 +23384,8 @@ null
 "entree": 0.01072,
 "stop": 0.00898909090909091,
 "risque_pct": 16.1,
-"cours": 0.00764,
-"latent_pct": -28.7,
+"cours": 0.00782,
+"latent_pct": -27.1,
 "nb_paliers": 3,
 "paliers_atteints": 0,
 "prochain_palier": 0.016155000000000003,
@@ -26161,6 +26259,20 @@ null
 0.00767,
 0.00738,
 0.00764
+],
+[
+"2026-12-17T04:00",
+0.00764,
+0.00796,
+0.00764,
+0.00783
+],
+[
+"2026-12-17T08:00",
+0.00783,
+0.00802,
+0.00776,
+0.00782
 ]
 ],
 "ligne_haut": [
@@ -26221,7 +26333,7 @@ null
 {
 "crypto": "ORDI/USDT",
 "symbole": "ORDI",
-"rang": 399,
+"rang": 408,
 "statut": "terminé",
 "btc": "baissier",
 "conforme": false,
@@ -26230,8 +26342,8 @@ null
 "entree": 2.616,
 "stop": 1.963285714285714,
 "risque_pct": 25.0,
-"cours": 2.088,
-"latent_pct": -20.2,
+"cours": 2.104,
+"latent_pct": -19.6,
 "nb_paliers": 5,
 "paliers_atteints": 0,
 "prochain_palier": 2.933,
@@ -29574,6 +29686,20 @@ null
 2.088,
 1.996,
 2.088
+],
+[
+"2026-12-17T04:00",
+2.088,
+2.136,
+2.086,
+2.095
+],
+[
+"2026-12-17T08:00",
+2.096,
+2.118,
+2.085,
+2.104
 ]
 ],
 "ligne_haut": [
@@ -29648,7 +29774,7 @@ null
 {
 "crypto": "RIVER/USDT",
 "symbole": "RIVER",
-"rang": 454,
+"rang": 427,
 "statut": "terminé",
 "btc": "baissier",
 "conforme": false,
@@ -29657,8 +29783,8 @@ null
 "entree": 0.8148,
 "stop": 0.47494545454545456,
 "risque_pct": 41.7,
-"cours": 0.8935,
-"latent_pct": 9.7,
+"cours": 0.8949,
+"latent_pct": 9.8,
 "nb_paliers": 5,
 "paliers_atteints": 2,
 "prochain_palier": 2.59195,
@@ -31084,20 +31210,6 @@ null
 ]
 ],
 "bougies_4h": [
-[
-"2026-09-18T00:00",
-1.2233,
-1.245,
-1.2122,
-1.2308
-],
-[
-"2026-09-18T04:00",
-1.2308,
-1.2359,
-1.215,
-1.2191
-],
 [
 "2026-09-18T08:00",
 1.2191,
@@ -34870,6 +34982,20 @@ null
 0.9256,
 0.8639,
 0.8935
+],
+[
+"2026-12-17T04:00",
+0.8935,
+0.9233,
+0.8597,
+0.8791
+],
+[
+"2026-12-17T08:00",
+0.8791,
+0.9126,
+0.8614,
+0.8949
 ]
 ],
 "ligne_haut": [
@@ -34944,7 +35070,7 @@ null
 {
 "crypto": "DEXE/USDT",
 "symbole": "DEXE",
-"rang": 516,
+"rang": 508,
 "statut": "terminé",
 "btc": "baissier",
 "conforme": false,
@@ -34953,8 +35079,8 @@ null
 "entree": 1.169,
 "stop": 0.882,
 "risque_pct": 24.6,
-"cours": 0.835,
-"latent_pct": -28.6,
+"cours": 0.871,
+"latent_pct": -25.5,
 "nb_paliers": 5,
 "paliers_atteints": 0,
 "prochain_palier": 1.361,
@@ -36037,20 +36163,6 @@ null
 ]
 ],
 "bougies_4h": [
-[
-"2026-09-18T00:00",
-1.811,
-1.843,
-1.805,
-1.832
-],
-[
-"2026-09-18T04:00",
-1.832,
-1.856,
-1.823,
-1.838
-],
 [
 "2026-09-18T08:00",
 1.839,
@@ -39823,6 +39935,20 @@ null
 0.837,
 0.822,
 0.835
+],
+[
+"2026-12-17T04:00",
+0.838,
+0.851,
+0.832,
+0.849
+],
+[
+"2026-12-17T08:00",
+0.848,
+0.886,
+0.848,
+0.871
 ]
 ],
 "ligne_haut": [
@@ -39897,7 +40023,7 @@ null
 {
 "crypto": "HOLO/USDT",
 "symbole": "HOLO",
-"rang": 538,
+"rang": 541,
 "statut": "terminé",
 "btc": "baissier",
 "conforme": false,
@@ -39906,8 +40032,8 @@ null
 "entree": 0.0401,
 "stop": 0.03586363636363636,
 "risque_pct": 10.6,
-"cours": 0.0326,
-"latent_pct": -18.7,
+"cours": 0.0331,
+"latent_pct": -17.5,
 "nb_paliers": 4,
 "paliers_atteints": 0,
 "prochain_palier": 0.0435,
@@ -43516,6 +43642,20 @@ null
 0.0327,
 0.032,
 0.0326
+],
+[
+"2026-12-17T04:00",
+0.0327,
+0.0329,
+0.0327,
+0.0329
+],
+[
+"2026-12-17T08:00",
+0.0329,
+0.0331,
+0.0328,
+0.0331
 ]
 ],
 "ligne_haut": [
@@ -43583,7 +43723,7 @@ null
 {
 "crypto": "SOMI/USDT",
 "symbole": "SOMI",
-"rang": 590,
+"rang": 603,
 "statut": "terminé",
 "btc": "baissier",
 "conforme": false,
@@ -43592,8 +43732,8 @@ null
 "entree": 0.1189,
 "stop": 0.08836363636363635,
 "risque_pct": 25.7,
-"cours": 0.1563,
-"latent_pct": 31.5,
+"cours": 0.1559,
+"latent_pct": 31.1,
 "nb_paliers": 2,
 "paliers_atteints": 2,
 "prochain_palier": null,
@@ -46110,6 +46250,20 @@ null
 0.157,
 0.1542,
 0.1563
+],
+[
+"2026-12-17T04:00",
+0.1565,
+0.158,
+0.1559,
+0.1568
+],
+[
+"2026-12-17T08:00",
+0.1569,
+0.1585,
+0.1548,
+0.1559
 ]
 ],
 "ligne_haut": [
@@ -46163,7 +46317,7 @@ null
 {
 "crypto": "MEME/USDT",
 "symbole": "MEME",
-"rang": 657,
+"rang": 644,
 "statut": "terminé",
 "btc": "baissier",
 "conforme": false,
@@ -46172,8 +46326,8 @@ null
 "entree": 0.000291,
 "stop": 0.00021572727272727276,
 "risque_pct": 25.9,
-"cours": 0.000336,
-"latent_pct": 15.5,
+"cours": 0.000348,
+"latent_pct": 19.6,
 "nb_paliers": 5,
 "paliers_atteints": 5,
 "prochain_palier": null,
@@ -49537,6 +49691,20 @@ null
 0.00034,
 0.000329,
 0.000336
+],
+[
+"2026-12-17T04:00",
+0.000337,
+0.000341,
+0.000332,
+0.000341
+],
+[
+"2026-12-17T08:00",
+0.000341,
+0.000349,
+0.000339,
+0.000348
 ]
 ],
 "ligne_haut": [
@@ -49611,7 +49779,7 @@ null
 {
 "crypto": "MOG/USDT",
 "symbole": "MOG",
-"rang": 673,
+"rang": 666,
 "statut": "terminé",
 "btc": "baissier",
 "conforme": false,
@@ -49620,8 +49788,8 @@ null
 "entree": 8.415e-08,
 "stop": 6.960999999999999e-08,
 "risque_pct": 17.3,
-"cours": 5.298e-08,
-"latent_pct": -37.0,
+"cours": 5.45e-08,
+"latent_pct": -35.2,
 "nb_paliers": 2,
 "paliers_atteints": 0,
 "prochain_palier": 9.709500000000001e-08,
@@ -53412,6 +53580,20 @@ null
 5.351e-08,
 5.207e-08,
 5.298e-08
+],
+[
+"2026-12-17T04:00",
+5.298e-08,
+5.378e-08,
+5.278e-08,
+5.331e-08
+],
+[
+"2026-12-17T08:00",
+5.331e-08,
+5.524e-08,
+5.317e-08,
+5.45e-08
 ]
 ],
 "ligne_haut": [
